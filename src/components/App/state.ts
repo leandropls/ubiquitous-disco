@@ -1,8 +1,16 @@
-import {atom} from "jotai";
-import {createComponentContext} from "../../storeUtil.tsx";
+import {createComponentStore} from "../../storeUtil.ts";
 
-export const firstAtom = atom(0);
-export const secondAtom = atom(0);
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+declare const APP_BRAND: unique symbol;
 
-export const AppContext = createComponentContext();
+const {createAtom, useAtom, useStore, ContextProvider} = createComponentStore<typeof APP_BRAND>();
+
+export const firstAtom = createAtom(0);
+export const secondAtom = createAtom(0);
+
+export {
+  ContextProvider as AppContextProvider,
+  useAtom as useAppAtom,
+  useStore as useAppStore,
+};
 

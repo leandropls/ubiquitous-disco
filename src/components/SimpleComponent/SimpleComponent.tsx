@@ -1,11 +1,10 @@
 import { useRenderCount } from '../../hooks/useRenderCount.ts'
-import {AppContext, firstAtom, secondAtom} from "../App/state.ts";
-import {useContextAtom} from "../../storeUtil.tsx";
+import {firstAtom, secondAtom, useAppAtom} from "../App/state.ts";
 
 export function SimpleComponent() {
   const renderCount = useRenderCount()
-  const [firstValue, setFirstValue] = useContextAtom(AppContext, firstAtom);
-  const [secondValue, setSecondValue] = useContextAtom(AppContext, secondAtom);
+  const [firstValue, setFirstValue] = useAppAtom(firstAtom);
+  const [secondValue, setSecondValue] = useAppAtom(secondAtom);
 
   return (
     <div className="component simple-component">

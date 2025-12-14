@@ -1,10 +1,9 @@
 import {useRenderCount} from '../../hooks/useRenderCount.ts'
 import {Level2} from '../Level2/Level2.tsx'
-import {AppContext, firstAtom} from "../App/state.ts";
-import {useContextAtom} from "../../storeUtil.tsx";
+import {firstAtom, useAppAtom} from "../App/state.ts";
 
 export function Level1() {
-  const [firstValue,] = useContextAtom(AppContext, firstAtom);
+  const [firstValue,] = useAppAtom(firstAtom);
   const renderCount = useRenderCount()
 
   return (

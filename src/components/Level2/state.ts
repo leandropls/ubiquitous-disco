@@ -1,10 +1,14 @@
-import {atom, type PrimitiveAtom} from "jotai";
-import {createComponentContext, useContextAtom} from "../../storeUtil.tsx";
+import {createComponentStore} from "../../storeUtil.ts";
 
-export const thirdAtom = atom(0);
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+declare const LEVEL2_BRAND: unique symbol;
 
-export const Level2Context = createComponentContext();
+const {ContextProvider, createAtom, useAtom, useStore} = createComponentStore<typeof LEVEL2_BRAND>();
 
-export function useLevel2Atom<T>(anAtom: PrimitiveAtom<T>) {
-  return useContextAtom(Level2Context, anAtom);
-}
+export const thirdAtom = createAtom(0);
+
+export {
+  ContextProvider as Level2ContextProvider,
+  useAtom as useLevel2Atom,
+  useStore as useLevel2Store,
+};

@@ -3,14 +3,13 @@ import '../components.css'
 import {SimpleComponent} from '../SimpleComponent/SimpleComponent.tsx'
 import {Level1} from '../Level1/Level1.tsx'
 import {SecondValueComponent} from '../SecondValueComponent/SecondValueComponent.tsx'
-import {AppContext} from "./state.ts";
-import {useComponentStore} from "../../storeUtil.tsx";
+import {AppContextProvider, useAppStore} from "./state.ts";
 
 
 function App() {
-  const appState = useComponentStore();
+  const appState = useAppStore();
   return (
-    <AppContext.Provider value={appState}>
+    <AppContextProvider value={appState}>
       <div className="app-container">
         <h1>React State Management Playground</h1>
         <div className="layout">
@@ -19,7 +18,7 @@ function App() {
           <SecondValueComponent/>
         </div>
       </div>
-    </AppContext.Provider>
+    </AppContextProvider>
   )
 }
 
