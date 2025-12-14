@@ -1,0 +1,25 @@
+#root {
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.app-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.app-container h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 24px;
+}
+
+.layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.layout > * {
+  flex: 1;
+}

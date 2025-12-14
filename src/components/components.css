@@ -1,0 +1,102 @@
+.component {
+  position: relative;
+  padding: 20px;
+  margin: 0;
+  border: 2px solid #333;
+}
+
+.component p {
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.render-count {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  min-width: 90px;
+  text-align: right;
+}
+
+/* Simple Component */
+.simple-component {
+  border-color: #ff6b6b;
+  background-color: rgba(255, 107, 107, 0.05);
+  min-height: 150px;
+}
+
+/* Level 1 - Outer nested */
+.level-1 {
+  border-color: #4ecdc4;
+  background-color: rgba(78, 205, 196, 0.05);
+  min-height: 350px;
+}
+
+/* Level 2 - Middle nested */
+.level-2 {
+  border-color: #45b7d1;
+  background-color: rgba(69, 183, 209, 0.05);
+  margin-top: 15px;
+  min-height: 280px;
+}
+
+/* Level 2 children flex container */
+.level-2-children {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.level-2-children > * {
+  flex: 1;
+}
+
+/* Level 3 - Innermost nested */
+.level-3 {
+  border-color: #96ceb4;
+  background-color: rgba(150, 206, 180, 0.05);
+  margin-top: 15px;
+  min-height: 100px;
+}
+
+/* Level 3b - Alternative Level 3 sibling */
+.level-3b {
+  border-color: #ffd93d;
+  background-color: rgba(255, 217, 61, 0.05);
+  min-height: 100px;
+}
+
+/* Level 3c - Level 3 with button interaction */
+.level-3c {
+  border-color: #ff6b9d;
+  background-color: rgba(255, 107, 157, 0.05);
+  min-height: 100px;
+}
+
+.level-3c button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background-color: #ff6b9d;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.level-3c button:hover {
+  background-color: #ff5585;
+}
+
+/* Second Value Component */
+.second-value-component {
+  border-color: #b19cd9;
+  background-color: rgba(177, 156, 217, 0.05);
+  min-height: 150px;
+}
