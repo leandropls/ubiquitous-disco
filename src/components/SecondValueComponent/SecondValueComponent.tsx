@@ -1,9 +1,10 @@
 import { useRenderCount } from '../../hooks/useRenderCount'
-import { secondAtom, useAppAtom } from '../App/state'
+import {AppContext, secondAtom} from '../App/state'
+import {useContextAtom} from "../../storeUtil.tsx";
 
 export function SecondValueComponent() {
   const renderCount = useRenderCount()
-  const [secondValue] = useAppAtom(secondAtom)
+  const [secondValue] = useContextAtom(AppContext, secondAtom)
 
   return (
     <div className="component second-value-component">
